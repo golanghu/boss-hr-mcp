@@ -1,0 +1,32 @@
+{
+  "selectors": {
+    "search_menu": "dl.menu-geeksearch",
+    "search_frame": "#searchContent iframe",
+    "search_input": "input.search-input",
+    "geek_card": "li.geek-info-card",
+    "contact_link": "a[data-contact]",
+    "dialog_body": "div.boss-dialog__body",
+    "dialog_active": "div.dialog-wrap.active",
+    "resume_frame": "iframe[src*='c-resume']",
+    "share_image": "img.share-image",
+    "greet_button": "button.btn-getcontact, .btn-getcontact",
+    "verify_marks": ".verify-wrap, .captcha, .slider-verify, [class*='verify'], [class*='captcha']"
+  },
+  "scoring": {
+    "base": 50,
+    "domain_per_hit": 8,
+    "domain_max": 24,
+    "tech_per_hit": 6,
+    "tech_max": 24,
+    "bonus": 10,
+    "doctor": 8,
+    "master": 4,
+    "salary_low": 6,
+    "salary_mid": 3,
+    "salary_high_penalty": -5,
+    "exp_sweet": 5,
+    "exp_junior_penalty": -5,
+    "leave_ready": 4,
+    "month_ready": 2
+  }
+}
